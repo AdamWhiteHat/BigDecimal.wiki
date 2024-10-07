@@ -1,6 +1,6 @@
-### [ExtendedNumerics.BigDecimal](index 'index')
+#### [ExtendedNumerics.BigDecimal](index 'index')
 
-## ExtendedNumerics Namespace
+### ExtendedNumerics Namespace
 
 | Structs | |
 | :--- | :--- |
