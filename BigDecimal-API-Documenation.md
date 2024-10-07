@@ -1,6 +1,5 @@
 
-## BigDecimal Struct
-
+# BigDecimal
     
 BigDecimal is an arbitrary precision floating point number type/class.<br/>
 It stores a Mantissa and an Exponent. The Mantissa is of type BigInteger, enabling BigDecimal to have arbitrary precision. BigDecimal is a base-10 floating point number.<br/>
