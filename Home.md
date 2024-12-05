@@ -8,20 +8,19 @@
 
 <br />
 
-
-* [Introduction](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#introduction)
-  * [What is it?](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#what-is-it)
-  * [How does it work?](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#how-does-it-work)
-  * [Trigonometric Functions Implementation](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#trigonometric-functions-implementation)
-* [Using BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#using-bigdecimal)
-  * [Setting the Precision](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#setting-the-precision)
-  * [Globalization, Cultures, Parsing and Number Formats](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#globalization-cultures-parsing-and-number-formats)
-  * [Using in PowerShell](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#using-in-powershell)
-  * [Storing in SQL](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#storing-in-sql)
-* [Contributing](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#contributing)
-  * [Bug reports & Feature Requests](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#bug-reports--feature-requests)
-  * [Questions & Discussions](https://github.com/AdamWhiteHat/BigDecimal/wiki/Documentation#questions--discussions)
-
+* [Introduction](https://github.com/AdamWhiteHat/BigDecimal/wiki#introduction)
+  * [What is it?](https://github.com/AdamWhiteHat/BigDecimal/wiki#what-is-it)
+  * [How does it work?](https://github.com/AdamWhiteHat/BigDecimal/wiki#how-does-it-work)
+  * [Trigonometric Functions Implementation](https://github.com/AdamWhiteHat/BigDecimal/wiki#trigonometric-functions-implementation)
+* [Using BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki#using-bigdecimal)
+  * [Setting the Precision](https://github.com/AdamWhiteHat/BigDecimal/wiki#setting-the-precision)
+  * [Globalization, Cultures, Parsing and Number Formats](https://github.com/AdamWhiteHat/BigDecimal/wiki#globalization-cultures-parsing-and-number-formats)
+  * [Using in PowerShell](https://github.com/AdamWhiteHat/BigDecimal/wiki#using-in-powershell)
+  * [Storing in SQL](https://github.com/AdamWhiteHat/BigDecimal/wiki#storing-in-sql)
+* [Contributing](https://github.com/AdamWhiteHat/BigDecimal/wiki#contributing)
+  * [Bug reports & Feature Requests](https://github.com/AdamWhiteHat/BigDecimal/wiki#bug-reports--feature-requests)
+  * [Questions & Discussions](https://github.com/AdamWhiteHat/BigDecimal/wiki#questions--discussions)
+* [BigDecimal API Documentation](https://github.com/AdamWhiteHat/BigDecimal/wiki/BigDecimal-API-Documenation)
 
 <br /><br /><br />
 
