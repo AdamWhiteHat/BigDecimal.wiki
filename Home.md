@@ -105,7 +105,7 @@ There are two static properties of BigDecimal that control its behavior that you
 * BigDecimal.Precision
 * BigDecimal.AlwaysTruncate
 
-The default value for BigDecimal.Precision is 2000;
+The default value for BigDecimal.Precision is 100.
 The default value for BigDecimal.AlwaysTruncate is false.
 
 ### When BigDecimal.AlwaysTruncate is true
