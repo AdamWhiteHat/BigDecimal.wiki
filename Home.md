@@ -14,6 +14,7 @@
   * [Trigonometric Functions Implementation](https://github.com/AdamWhiteHat/BigDecimal/wiki#trigonometric-functions-implementation)
 * [Using BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki#using-bigdecimal)
   * [Setting the Precision](https://github.com/AdamWhiteHat/BigDecimal/wiki#setting-the-precision)
+  * [Caution needed when converting from a Double or Float](https://github.com/AdamWhiteHat/BigDecimal/wiki#caution-needed-when-converting-from-a-double-or-float)
   * [Globalization, Cultures, Parsing and Number Formats](https://github.com/AdamWhiteHat/BigDecimal/wiki#globalization-cultures-parsing-and-number-formats)
   * [Using in PowerShell](https://github.com/AdamWhiteHat/BigDecimal/wiki#using-in-powershell)
   * [Storing in SQL](https://github.com/AdamWhiteHat/BigDecimal/wiki#storing-in-sql)
@@ -133,6 +134,20 @@ If you are finding your calculations are taking a long time to return, and you f
 
 <br /><br /><br />
 
+
+## Caution needed when converting from a Double or Float
+
+A problem that crops up every now and again, as users of the library are occasionally bitten by it, is the imprecision that can arise when casting to a BigDecimal (or instantiating with the new keyword) from a double or a float.
+
+The problem stems from the fact that the mantissa of a double or a float is stored as number in base-2, and BigDecimal stores its mantissa in base-10.
+There are certain fractional values that cannot be perfectly represented with a base-2 floating point number (1/10 for example), and there are  certain fractional values that cannot be perfectly represented with a base-10 floating point number (1/3 for example). Because a double cannot be perfectly represented by a base-10 mantissa, casting from a double (or instantiating a BigDecimal from a double) may introduce some error at the edge of precision (for a double). Most of the time it handles this well, and you wont notice a problems, but it is a potential source of error and imprecision, so its something to be aware of, and avoid if possible. 
+
+If your number can be represented as a fraction, there is a an overload of the BigDecimal constructor that accepts a numerator and a denominator.
+
+Note that because the System.Decimal type uses a base-10 mantissa, conversion or casting from a decimal value type should be lossless, so prefer instantiating from a decimal if at all possible.
+
+
+<br /><br /><br />
 
 ## Globalization, Cultures, Parsing and Number Formats
 
