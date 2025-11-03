@@ -20,7 +20,7 @@ public static ExtendedNumerics.BigDecimal Round(ExtendedNumerics.BigDecimal valu
 
 <a name='ExtendedNumerics.BigDecimal.Round(ExtendedNumerics.BigDecimal,int,ExtendedNumerics.RoundingStrategy).roundingStrategy'></a>
 
-`roundingStrategy` [ExtendedNumerics.RoundingStrategy](https://docs.microsoft.com/en-us/dotnet/api/ExtendedNumerics.RoundingStrategy 'ExtendedNumerics.RoundingStrategy')
+`roundingStrategy` [ExtendedNumerics.RoundingStrategy](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.RoundingStrategy 'ExtendedNumerics.RoundingStrategy')
 
 #### Returns
 [BigDecimal](ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
