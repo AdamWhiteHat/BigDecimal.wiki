@@ -1,4 +1,4 @@
-#### [ExtendedNumerics.BigDecimal](index 'index')
+#### [ExtendedNumerics.BigDecimal](ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
 
 ## ExtendedNumerics.Helpers Namespace
 
