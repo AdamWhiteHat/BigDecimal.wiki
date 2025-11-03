@@ -1,4 +1,4 @@
-#### [ExtendedNumerics.BigDecimal](index 'index')
+#### [ExtendedNumerics.BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
 ### [ExtendedNumerics.Helpers](ExtendedNumerics.Helpers 'ExtendedNumerics.Helpers').[BigIntegerHelper](ExtendedNumerics.Helpers.BigIntegerHelper 'ExtendedNumerics.Helpers.BigIntegerHelper')
 
 ## BigIntegerHelper.TryParseFraction(this string, Nullable<BigDecimal>) Method
