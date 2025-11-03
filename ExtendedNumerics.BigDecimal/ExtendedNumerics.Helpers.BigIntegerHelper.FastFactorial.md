@@ -1,5 +1,5 @@
-#### [ExtendedNumerics.BigDecimal](index 'index')
-### [ExtendedNumerics.Helpers](ExtendedNumerics.Helpers 'ExtendedNumerics.Helpers').[BigIntegerHelper](ExtendedNumerics.Helpers.BigIntegerHelper 'ExtendedNumerics.Helpers.BigIntegerHelper')
+#### [ExtendedNumerics.BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
+### [ExtendedNumerics.Helpers](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.Helpers 'ExtendedNumerics.Helpers').[BigIntegerHelper](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.Helpers.BigIntegerHelper 'ExtendedNumerics.Helpers.BigIntegerHelper')
 
 ## BigIntegerHelper.FastFactorial Class
 
