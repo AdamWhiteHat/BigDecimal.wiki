@@ -1,10 +1,10 @@
-#### [ExtendedNumerics.BigDecimal](index 'index')
-### [ExtendedNumerics.Helpers](ExtendedNumerics.Helpers 'ExtendedNumerics.Helpers').[BigIntegerHelper](ExtendedNumerics.Helpers.BigIntegerHelper 'ExtendedNumerics.Helpers.BigIntegerHelper')
+#### [ExtendedNumerics.BigDecimal](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
+### [ExtendedNumerics.Helpers](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.Helpers 'ExtendedNumerics.Helpers').[BigIntegerHelper](https://github.com/AdamWhiteHat/BigDecimal/wiki/ExtendedNumerics.Helpers.BigIntegerHelper 'ExtendedNumerics.Helpers.BigIntegerHelper')
 
 ## BigIntegerHelper.NthRoot(this BigInteger, int, BigInteger) Method
 
   
-Returns the NTHs root of a [System.Numerics.BigInteger](https://docs.microsoft.com/en-us/dotnet/api/System.Numerics.BigInteger 'System.Numerics.BigInteger') with [remainder](ExtendedNumerics.Helpers.BigIntegerHelper.NthRoot(thisSystem.Numerics.BigInteger,int,System.Numerics.BigInteger).md#ExtendedNumerics.Helpers.BigIntegerHelper.NthRoot(thisSystem.Numerics.BigInteger,int,System.Numerics.BigInteger).remainder 'ExtendedNumerics.Helpers.BigIntegerHelper.NthRoot(this System.Numerics.BigInteger, int, System.Numerics.BigInteger).remainder').  
+Returns the NTHs root of a [System.Numerics.BigInteger](https://docs.microsoft.com/en-us/dotnet/api/System.Numerics.BigInteger 'System.Numerics.BigInteger') with remainder.  
   
 The root must be greater than or equal to 1 or value must be a positive integer.
 
