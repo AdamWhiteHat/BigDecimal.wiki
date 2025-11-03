@@ -1,4 +1,4 @@
-#### [ExtendedNumerics.BigDecimal](index 'index')
+#### [ExtendedNumerics.BigDecimal](ExtendedNumerics.BigDecimal 'ExtendedNumerics.BigDecimal')
 ### [ExtendedNumerics](ExtendedNumerics 'ExtendedNumerics')
 
 ## BigDecimal Struct
